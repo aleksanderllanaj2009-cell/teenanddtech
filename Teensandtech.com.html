@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finding Balance | Digital Wellness Portal</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --accent: #38bdf8;
+            --text-main: #f1f5f9;
+            --text-dim: #94a3b8;
+        }
+
+        * { box-sizing: border-box; scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(15, 23, 42, 0.9);
+            backdrop-filter: blur(10px);
+            display: flex;
+            justify-content: center;
+            padding: 1rem;
+            z-index: 1000;
+            border-bottom: 1px solid #334155;
+        }
+
+        nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover { color: var(--accent); }
+
+        /* --- Hero Section --- */
+        header {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+            padding: 20px;
+        }
+
+        header h1 { font-size: 3.5rem; margin: 0; color: var(--accent); }
+        header p { font-size: 1.2rem; color: var(--text-dim); max-width: 600px; }
+
+        /* --- Layout Container --- */
+        section {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 100px 20px;
+            border-bottom: 1px solid #334155;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 16px;
+            border: 1px solid #334155;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        .card h3 { color: var(--accent); margin-top: 0; }
+
+        /* --- Interactive Stats --- */
+        .stat-box {
+            background: linear-gradient(135deg, #0ea5e9, #2563eb);
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            padding: 50px 20px;
+            color: var(--text-dim);
+            font-size: 0.8rem;
+        }
+
+        .btn {
+            background: var(--accent);
+            color: var(--bg);
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            nav { font-size: 0.7rem; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#intro">Introduction</a>
+    <a href="#imbalance">Symptoms</a>
+    <a href="#costs">The Science</a>
+    <a href="#solutions">The Strategy</a>
+</nav>
+
+<header id="intro">
+    <h1>Finding Balance</h1>
+    <p>A teen's survival guide to the digital age. Learn why we're hooked and how to take back control.</p>
+    <a href="#solutions" class="btn">Get Started</a>
+</header>
+
+<section>
+    <h2>01. The Digital Landscape</h2>
+    <div class="grid">
+        <div class="stat-box">8 Hours<br><small>Avg Daily Screen Time</small></div>
+        <div class="stat-box">500+<br><small>Daily Notifications</small></div>
+        <div class="stat-box">72%<br><small>Feel Urgency to Reply</small></div>
+    </div>
+    <p style="margin-top:30px; color: var(--text-dim);">We live in a world designed to keep us scrolling. Every "like" and "ping" is a tiny hit of dopamine that keeps our brains coming back for more. Real balance starts with understanding the game.</p>
+</section>
+
+<section id="imbalance">
+    <h2>02. Red Flags & Symptoms</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Physical Toll</h3>
+            <p>Eye strain, "tech neck" (back pain), and constant headaches from blue light exposure.</p>
+        </div>
+        <div class="card">
+            <h3>Time Blindness</h3>
+            <p>That feeling when "five more minutes" on TikTok accidentally becomes two hours of lost time.</p>
+        </div>
+        <div class="card">
+            <h3>The Anxiety Loop</h3>
+            <p>Feeling restless or panicked when your phone battery is low or when you lose Wi-Fi.</p>
+        </div>
+    </div>
+</section>
+
+<section id="costs">
+    <h2>03. The Hidden Costs</h2>
+    <div class="card" style="width: 100%;">
+        <h3>Sleep & Mental Health</h3>
+        <p>Blue light prevents the production of melatonin, the sleep hormone. Missing just 1 hour of sleep per night can significantly lower your mood and focus at school.</p>
+    </div>
+    <div class="grid">
+        <div class="card">
+            <h3>Academic Impact</h3>
+            <p>It takes the brain roughly 23 minutes to fully refocus after checking one notification.</p>
+        </div>
+        <div class="card">
+            <h3>Social Comparison</h3>
+            <p>We compare our "behind-the-scenes" to everyone else's highlight reel, leading to lower self-esteem.</p>
+        </div>
+    </div>
+</section>
+
+<section id="solutions">
+    <h2>04. Your Balanced Toolkit</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>The 20-20-20 Rule</h3>
+            <p>Every 20 minutes, look at something 20 feet away for 20 seconds. Resets your focus and vision.</p>
+        </div>
+        <div class="card">
+            <h3>Grayscale Mode</h3>
+            <p>Turn your phone screen to black and white. It makes apps like Instagram way less "addictive" to look at.</p>
+        </div>
+        <div class="card">
+            <h3>Morning Buffer</h3>
+            <p>Don't check your phone for the first 30 minutes of the day. Own your morning before the world demands your attention.</p>
+        </div>
+    </div>
+    <center><a href="#intro" class="btn" style="background: transparent; color: var(--accent); border: 1px solid var(--accent);">Back to Top</a></center>
+</section>
+
+<footer>
+    <p>Project created for Shqipëria High School Curriculum - Grade 11</p>
+    <p>Contributors: Member 1, Member 2, Member 3, Member 4</p>
+</footer>
+
+</body>
+</html>
